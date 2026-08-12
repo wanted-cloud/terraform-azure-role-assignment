@@ -52,8 +52,8 @@ variable "description" {
 }
 
 variable "skip_service_principal_aad_check" {
-  description = "Flag to skip service principal AAD check."
+  description = "Flag to skip service principal AAD check. Defaults to null (attribute omitted) so the assignment can be cleanly imported/adopted — a concrete value here is a non-updatable diff against an existing assignment (\"doesn't support update\"). null behaves as false at create."
   type        = bool
-  default     = false
+  default     = null
 }
 
