@@ -21,7 +21,7 @@ No requirements.
 
 The following providers are used by this module:
 
-- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm)
+- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (5.16.0)
 
 ## Required Inputs
 
@@ -127,11 +127,11 @@ Default: `""`
 
 ### <a name="input_skip_service_principal_aad_check"></a> [skip\_service\_principal\_aad\_check](#input\_skip\_service\_principal\_aad\_check)
 
-Description: Flag to skip service principal AAD check.
+Description: Flag to skip service principal AAD check. Defaults to null (attribute omitted) so the assignment can be cleanly imported/adopted — a concrete value here is a non-updatable diff against an existing assignment ("doesn't support update"). null behaves as false at create.
 
 Type: `bool`
 
-Default: `false`
+Default: `null`
 
 ## Outputs
 
