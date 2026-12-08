@@ -15,13 +15,17 @@ Simple Terraform building blog wrapping resources around Azure IAM role assignme
 
 ## Requirements
 
-No requirements.
+The following requirements are needed by this module:
+
+- <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
+
+- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (5.7.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (5.16.0)
+- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (5.7.0)
 
 ## Required Inputs
 
@@ -145,7 +149,7 @@ Description: Value of the role assignment which was created.
 
 The following resources are used by this module:
 
-- [azurerm_role_assignment.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) (resource)
+- [azurerm_role_assignment.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/role_assignment) (resource)
 
 ## Usage
 
